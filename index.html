@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    
+
+<meta charset="UTF-8">
+
+<!-- IMPORTANTE PARA CELULARES -->
+<meta name ="viewport" content ="width=device-width, initial-scale=1.0, user-scalable=no">
+
+<title>GATITO ESPACIAL</title>
+
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#000000">
+
+<script src="https://cdn.jsdelivr.net/npm/phaser@3/dist/phaser.js"></script>
+
+<script src ="inicio.js"></script>
+<script src ="juego.js"></script>
+<script src ="gameover.js"></script>
+<script src ="main.js"></script>
+
+<style>
+
+body{
+margin:0;
+padding:0;
+background:black;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;
+}
+
+/* Hace que el canvas se ajuste al celular */
+canvas{
+max-width:100%;
+height:auto;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="game"></div>
+
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("service-worker.js")
+}
+</script>
+</body>
+</html>
